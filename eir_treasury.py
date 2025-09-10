@@ -15,6 +15,7 @@ new_balance = st.number_input("Enter New Balance", value=0.0, step=1000.0)
 loan_availment_date = st.date_input("Enter Loan Availment Date")
 
 if uploaded_file and new_balance > 0:
+    #Trial2
     # Load Data
     df = pd.read_excel(uploaded_file)
 
@@ -193,4 +194,5 @@ if uploaded_file and new_balance > 0:
     # Download button
     csv_reporting = reporting_df.to_csv(index=False).encode("utf-8")
     st.download_button("⬇️ Download Reporting Dates CSV", data=csv_reporting, file_name="reporting_cashflow.csv") 
+
 
